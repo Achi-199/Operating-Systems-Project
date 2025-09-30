@@ -1,0 +1,19 @@
+# Compiled executables
+*.exe
+*.out
+*.o
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Log files
+*.log

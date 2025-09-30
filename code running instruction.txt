@@ -1,0 +1,4 @@
+1) gcc Second_Homework.c -o r8lr0e.out
+2) ./r8lr0e.out
+
+Code should be run on Linux system.
